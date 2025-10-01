@@ -1,0 +1,11 @@
+{
+    "name": "samyuktha/intern",
+    "autoload": {
+        "psr-4": {
+            "Samyuktha\\Intern\\": "src/"
+        }
+    },
+    "require": {
+        "predis/predis": "^3.2"
+    }
+}
