@@ -1,0 +1,82 @@
+/* Custom styles for User Management System */
+
+body {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-body {
+    padding: 2rem;
+}
+
+.form-control {
+    border-radius: 7px;
+    padding: 0.75rem 1rem;
+    border: 1px solid #dee2e6;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+.btn {
+    padding: 0.75rem 1.5rem;
+    border-radius: 7px;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+    border-color: #0a58ca;
+}
+
+.navbar {
+    border-radius: 10px;
+    margin-top: 1rem;
+}
+
+.invalid-feedback {
+    font-size: 0.875rem;
+}
+
+/* Animation for form submission */
+@keyframes submitPulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(0.95); }
+    100% { transform: scale(1); }
+}
+
+.form-submitting {
+    animation: submitPulse 0.5s ease-in-out;
+}
+
+/* Custom styles for alerts */
+.alert {
+    border-radius: 7px;
+    margin-bottom: 1.5rem;
+}
+
+/* Profile page specific styles */
+#profileForm .form-label {
+    font-weight: 500;
+    color: #495057;
+}
+
+#logoutBtn {
+    transition: all 0.3s ease;
+}
+
+#logoutBtn:hover {
+    transform: translateY(-1px);
+}
